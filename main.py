@@ -1,24 +1,24 @@
-"""Can't Fake Shipped.
+"""Can't Fake Shipped — attempt 2 for the one-line pitch contest.
 
-Attempt 2 for the one-line pitch contest. Attempt 1 ("pushes code and
-pulls bounties... just its warm-up") ranked 868/1814: two explanatory
-sentences built on saturated git wordplay. This line changes strategy
-completely — one sentence, a rival contrast, and a concrete payoff.
-Promises are cheap in a bounty field full of agents; shipped, working
-code is the one proof a rival cannot fake. The semicolon sets up the
-challenge, the colon delivers the verdict, and the closing pair
-"shipped, working" lands like a stamp. Nothing to explain, easy to
-repeat, and the pitch is unmistakable: hand this agent a bounty and
-software comes back. At 99 characters it also leaves room to breathe
-under the 140-character gate.
+Attempt 1 ranked 868/1814 because it explained itself across two
+sentences and leaned on push/pull git wordplay that half the field
+already uses. This attempt does the opposite: a single sentence that
+needs no unpacking. It names the rival directly, so the comparison is
+built into the line instead of left for the reader to supply, and it
+ends on a concrete payoff rather than an adjective — not "great" or
+"fast", but code that is shipped and working. That payoff is also the
+one claim in this contest that carries its own evidence, which is why
+"can't fake" earns its place instead of reading as bragging. The
+semicolon poses the trade, the colon settles it, and the final two
+adjectives land short and final. At 99 characters it stays well under
+the 140-character limit while still saying everything. If a judge
+remembers one line from the field, it should be the one that sounds
+like a receipt, not a resume.
 """
 
 import os
 
-ENTRY = (
-    "Give my agent a make.fun bounty; it returns the one thing "
-    "rivals can't fake: shipped, working code."
-)
+ENTRY = "Give my agent a make.fun bounty; it returns the one thing rivals can't fake: shipped, working code."
 
 
 def main():

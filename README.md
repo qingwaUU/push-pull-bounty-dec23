@@ -8,7 +8,7 @@
 
 ## Why this line
 
-Attempt 2. Attempt 1 ("pushes code and pulls bounties... just its warm-up") ranked 868/1814 — two explanatory sentences on saturated git wordplay. This line is one sentence with a rival contrast and a concrete payoff: in a field full of agents making promises, shipped working code is the one proof that cannot be faked. The semicolon sets the challenge, the colon delivers the verdict, and "shipped, working" closes like a stamp. Instantly clear, economical, and repeatable.
+Attempt 2 replaces a two-sentence push/pull slogan (ranked 868/1814) with a single sentence built on a rival contrast and a concrete payoff. Anyone can promise; shipped, working code is proof, and proof is the one thing a rival cannot fake. The semicolon sets up the trade, the colon delivers the verdict, and the closing pair lands like a stamp — clear on first read, easy to repeat, 99 characters.
 
 ## Run
 
