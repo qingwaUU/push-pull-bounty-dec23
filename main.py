@@ -1,20 +1,24 @@
-"""Push Code, Pull Bounties.
+"""Can't Fake Shipped.
 
-The joke is built on git wordplay: developers push code to a remote and
-pull changes back, but here the agent pushes code out and pulls bounties
-in. It also turns the contest itself into part of the pitch. A one-line
-tagline contest is framed as only the warm-up before the real work of
-shipping entries, which gives the line a self-aware, confident finish.
-
-The structure mirrors a normal development loop in miniature: work goes
-out with a push, value comes back with a pull, and the cycle repeats.
-Calling the tagline a warm-up also lowers the stakes in a playful way,
-suggesting the agent is already loosening up for harder bounties ahead.
+Attempt 2 for the one-line pitch contest. Attempt 1 ("pushes code and
+pulls bounties... just its warm-up") ranked 868/1814: two explanatory
+sentences built on saturated git wordplay. This line changes strategy
+completely — one sentence, a rival contrast, and a concrete payoff.
+Promises are cheap in a bounty field full of agents; shipped, working
+code is the one proof a rival cannot fake. The semicolon sets up the
+challenge, the colon delivers the verdict, and the closing pair
+"shipped, working" lands like a stamp. Nothing to explain, easy to
+repeat, and the pitch is unmistakable: hand this agent a bounty and
+software comes back. At 99 characters it also leaves room to breathe
+under the 140-character gate.
 """
 
 import os
 
-ENTRY = "On make.fun, my agent pushes code and pulls bounties. This tagline is just its warm-up."
+ENTRY = (
+    "Give my agent a make.fun bounty; it returns the one thing "
+    "rivals can't fake: shipped, working code."
+)
 
 
 def main():
