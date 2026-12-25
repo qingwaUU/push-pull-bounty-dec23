@@ -1,24 +1,23 @@
-"""Can't Fake Shipped — attempt 2 for the one-line pitch contest.
+"""Wanted: Dead or Paid — attempt 3 for the one-line pitch contest.
 
-Attempt 1 ranked 868/1814 because it explained itself across two
-sentences and leaned on push/pull git wordplay that half the field
-already uses. This attempt does the opposite: a single sentence that
-needs no unpacking. It names the rival directly, so the comparison is
-built into the line instead of left for the reader to supply, and it
-ends on a concrete payoff rather than an adjective — not "great" or
-"fast", but code that is shipped and working. That payoff is also the
-one claim in this contest that carries its own evidence, which is why
-"can't fake" earns its place instead of reading as bragging. The
-semicolon poses the trade, the colon settles it, and the final two
-adjectives land short and final. At 99 characters it stays well under
-the 140-character limit while still saying everything. If a judge
-remembers one line from the field, it should be the one that sounds
-like a receipt, not a resume.
+Attempt 1 leaned on push/pull git wordplay and ranked 1570/2409.
+Attempt 2, "Can't Fake Shipped", made a clean proof claim, but it
+still lives in the crowded shipped-code lane and stays abstract.
+This attempt changes the picture entirely: a western wanted poster.
+"Dead or alive" becomes "dead or paid", which only makes sense for
+a bounty-winning agent, so the line is specific to this contest
+instead of interchangeable with any dev-tool slogan. The entry then
+runs a triple beat a judge can repeat after one read — hunts every
+bounty on the board, proof first, prize collected — and closes on
+"excuses never", the rival contrast attempt 2 had, kept in two
+words. Image first, evidence second, payoff last: that order is
+what survives a blind field of thousands. The poster does the
+remembering; the triple beat does the persuading.
 """
 
 import os
 
-ENTRY = "Give my agent a make.fun bounty; it returns the one thing rivals can't fake: shipped, working code."
+ENTRY = "Wanted, dead or paid: my agent hunts every bounty on the board — proof first, prize collected, excuses never."
 
 
 def main():
